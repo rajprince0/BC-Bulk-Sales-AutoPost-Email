@@ -1,0 +1,15 @@
+{
+    "id": "3bb1a8a6-1a4a-59c5-8802-58d4cfde09e1",
+    "name": "BCR Sales AutoPost Email",
+    "publisher": "Business Central with Raj",
+    "version": "1.0.0.0",
+    "platform": "1.0.0.0",
+    "application": "26.0.0.0",
+    "runtime": "15.0",
+    "idRanges": [
+        {
+            "from": 60000,
+            "to": 80999
+        }
+    ]
+}

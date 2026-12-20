@@ -1,0 +1,7 @@
+.alpackages/
+.vscode/
+.snapshots/
+*.app
+*.pfx
+*.key
+.env
