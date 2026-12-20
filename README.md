@@ -1,4 +1,4 @@
-# Sales AutoPost Email
+# Bulk Sales AutoPost Email
 
 Use the order list batch action or select posted invoices for email. The sample substitutes Standard Sales - Invoice, a plain message and a new sent flag. Commercial and pro forma reports and bespoke HTML are excluded. The flag starts false even for invoices emailed elsewhere. Use only a sandbox with an isolated test mailbox and synthetic customer and salesperson addresses. Verify failed posting, missing recipients, retry, job queue and duplicate handling. Sending can succeed before a database rollback.
 
